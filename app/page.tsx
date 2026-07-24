@@ -49,7 +49,7 @@ export default function Home() {
             <a href="#kontak" className="hover:text-white transition-colors">Kontak</a>
           </nav>
           <a 
-            href="https://wa.me/6281234567890?text=Halo%20Admin,%20saya%20mau%20order" 
+            href="https://wa.me/6281511554976?text=Halo%20Admin,%20saya%20mau%20order" 
             target="_blank" 
             rel="noopener noreferrer"
             className="px-4 py-2 bg-emerald-600 hover:bg-emerald-500 text-white font-semibold text-sm rounded-lg transition-all"
@@ -77,7 +77,7 @@ export default function Home() {
         {/* TOMBOL WA */}
         <div id="kontak" className="mt-8">
           <a 
-            href="https://wa.me/6281234567890?text=Halo%20Admin,%20saya%20mau%20tanya%20tentang%20sablon%20kaos" 
+            href="https://wa.me/6281511554976?text=Halo%20Admin,%20saya%20mau%20tanya%20tentang%20sablon%20kaos" 
             target="_blank" 
             rel="noopener noreferrer"
             className="inline-flex items-center gap-3 px-8 py-4 bg-emerald-600 hover:bg-emerald-500 text-white font-bold text-lg rounded-full shadow-lg shadow-emerald-900/30 transition-all duration-300 transform hover:scale-105"
